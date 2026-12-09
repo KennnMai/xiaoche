@@ -1,0 +1,67 @@
+--- original/Car_V23_PA12.uvprojx
++++ fixed/Car_V23_PA12.uvprojx
+@@ -4,7 +4,7 @@
+   <Header>### uVision Project, (C) Keil Software</Header>
+   <Targets>
+     <Target>
+-      <TargetName>V2.3 PA12 STM32F103C8</TargetName>
++      <TargetName>V2.3 PA12 PWMFIX STM32F103C8</TargetName>
+       <ToolsetNumber>0x4</ToolsetNumber>
+       <ToolsetName>ARM-ADS</ToolsetName>
+       <uAC6>0</uAC6>
+@@ -45,7 +45,7 @@
+             <InvalidFlash>1</InvalidFlash>
+           </TargetStatus>
+           <OutputDirectory>.\Objects\</OutputDirectory>
+-          <OutputName>Car_V23_Race_PA12</OutputName>
++          <OutputName>Car_V23_PA12_PWMFix</OutputName>
+           <CreateExecutable>1</CreateExecutable>
+           <CreateLib>0</CreateLib>
+           <CreateHexFile>1</CreateHexFile>
+--- original/App\board.c
++++ fixed/App\board.c
+@@ -55,13 +55,14 @@
+ 
+ static void pwm_values(uint16_t a, uint16_t b, uint16_t c, uint16_t d)
+ {
++    /* Stage all four preloads together. Let the running timer latch them at
++       its next overflow; UG here would restart CNT on every drive update. */
+     TIM4->CR1 |= TIM_CR1_UDIS;
+     TIM4->CCR1 = a;
+     TIM4->CCR2 = b;
+     TIM4->CCR3 = c;
+     TIM4->CCR4 = d;
+     TIM4->CR1 &= ~TIM_CR1_UDIS;
+-    TIM4->EGR = TIM_EGR_UG;
+     last_pwm_ms = ms_now;
+ }
+ 
+@@ -483,11 +484,16 @@
+     TIM2->ARR = 65535u;
+     TIM2->EGR = TIM_EGR_UG;
+     TIM2->CR1 = TIM_CR1_CEN;
++    TIM4->CR1 = TIM_CR1_ARPE;
++    TIM4->PSC = 0u;
+     TIM4->ARR = PWM_PERIOD - 1u;
+     TIM4->CCMR1 = TIM4->CCMR2 = 0x6868u;
+     TIM4->CCER = 0x1111u;
+     pwm_values(0, 0, 0, 0);
+-    TIM4->CR1 = TIM_CR1_ARPE | TIM_CR1_CEN;
++    /* One update while stopped loads PSC/ARR/CCR and initializes the phase. */
++    TIM4->EGR = TIM_EGR_UG;
++    TIM4->SR = 0u;
++    TIM4->CR1 |= TIM_CR1_CEN;
+     for (pin = 6; pin <= 9; ++pin) pin_mode(GPIOB, (uint8_t)pin, 0xAu);
+     AFIO->EXTICR[0] = 0x1000u;
+     AFIO->EXTICR[1] = 0x0001u;
+--- original/App\main.c
++++ fixed/App\main.c
+@@ -375,7 +375,7 @@
+     Sensors_Init();
+     Board_Encoders(&diagnostic_zero);
+     select_menu(Board_Millis());
+-    Board_Print("V2.3 CAR PA12 115200 8N1 | HELP for serial diagnostics\r\n");
++    Board_Print("V2.3 CAR PA12 PWMFIX 115200 8N1 | HELP for serial diagnostics\r\n");
+     for (;;) {
+         uint32_t now;
+         bool held = false, release;

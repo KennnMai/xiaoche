@@ -1,0 +1,8 @@
+   text	   data	    bss	    dec	    hex	filename
+  18236	    124	   2024	  20384	   4fa0	D:\��ʵϰ\PWM_Fix_PA12\Car_V23_PA12_PWMFix.elf
+
+Algorithm       Hash                                                                   Path
+---------       ----                                                                   ----
+SHA256          2853DDE5ACB42C45ACBFAF102912D6C081D46313314A2205C89050960A6D5DAD       D:\金工实习\PWM_Fix_PA12\Car_V23…
+BUILD PASSED: complete V2.3 PA12 firmware with free-running TIM4 PWM.
+

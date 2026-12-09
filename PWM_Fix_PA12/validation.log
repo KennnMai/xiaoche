@@ -1,0 +1,24 @@
+ARM build: GNU Arm Embedded 10.2.1, -Wall -Wextra -Werror, link --fatal-warnings: PASS
+Original source regression: FAIL PWM counter reset by duty update (expected baseline failure)
+Baseline detection: PASS regression detects the original firmware defect
+Fixed regression:
+PASS drive update preserves timer phase; B reverse latches at overflow
+PASS 35-percent PWM across four fast/slow update cadences
+PASS both motor channels and both directions
+PASS brake and coast take effect within one 100-us PWM period
+PASS 120-ms stale-command stop, clock rollover, and interrupt mask preservation
+Original control regression:
+PASS detour left and right: odometry phases, actual line event, rejoin
+PASS completed cycles without ultrasonic echo do not assert a collision
+PASS close target commands brake
+PASS late obstacle reading halts before dogleg
+PASS stale ToF stream halts independently of no-target range status
+PASS bounded line search ends on missing line
+PASS wide mark stops in measured finish window, not on starting line
+PASS 300-second run limit
+PASS clock rollover
+Firmware integrity:
+PASS HEX/BIN/ELF agree: 18360 bytes at 0x08000000
+PASS all 59 vector entries, real application IRQs, RAM/stack bounds
+PASS calibration pages excluded; TIM4 UG occurs only before start
+Hardware programming and physical motor tests: NOT RUN

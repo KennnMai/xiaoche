@@ -1,0 +1,28 @@
+# Generated build intermediates and per-run hardware diagnostics.
+**/build/
+**/logs/
+**/Objects/
+**/Listings/
+**/__pycache__/
+*.o
+*.obj
+*.d
+*.map
+*.pyc
+*.pyo
+*.uvguix.*
+*.uvoptx
+FlyMcuConfig.ini
+*.bak
+*.tmp
+tmp/
+
+# Keep source, deployable HEX/BIN/ELF images and selected verification reports.
+# Local credentials must not be committed.
+.env
+.env.*
+!.env.example
+id_rsa
+id_ed25519
+*.pfx
+*.p12

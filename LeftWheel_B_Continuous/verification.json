@@ -1,0 +1,19 @@
+{
+  "offline_image_checks": "PASS",
+  "target": "STM32F103C8T6 Cortex-M3",
+  "physical_left_motor_connection": "D157B B",
+  "output": "PB8=low, PB9=10kHz/35% PWM, PB6=PB7=low",
+  "start_delay_ms": 3000,
+  "stop_button": "PA15 active low; latched until reset",
+  "binary_bytes": 1376,
+  "flash_start": "0x8000000",
+  "flash_end_inclusive": "0x800055f",
+  "reserved_calibration_start": "0x0800f800",
+  "initial_stack": "0x20005000",
+  "reset_vector": "0x80004fd",
+  "systick_vector": "0x8000179",
+  "hex_sha256": "96d84e0d9eb8284fd08f50366fc0f57f82e425d2d18857e07cd5b3e10ad2acd2",
+  "binary_sha256": "67e2d273e185f4fd8611c51bd3f594f47f70e0fb88fb42cf8cd6933c84d263ca",
+  "hardware_flashed_by_this_task": false,
+  "hardware_motor_test": "Not performed"
+}

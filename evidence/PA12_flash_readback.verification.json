@@ -1,0 +1,12 @@
+{
+  "verified": true,
+  "target": "STM32F103C8",
+  "firmware": "Car_V23_Race_PA12.hex",
+  "date": "2026-12-09",
+  "readback_bytes": 16384,
+  "hex_data_bytes": 15940,
+  "verified_range": "0x08000000-0x08003FFF",
+  "method": "byte-for-byte comparison with HEX data and 0xFF padding",
+  "readback_sha256": "adc4957847d23f0c3c94f02ec3239ede64d6604043d870bdda42c9722d72f455",
+  "readback_file": "D:\\金工实习\\DAPLink_PA12\\logs\\readback_1796809095003.bin"
+}

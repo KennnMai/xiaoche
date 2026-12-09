@@ -1,0 +1,436 @@
+{
+  "source_pdf": "2026年循迹小车分散实训PPT.pdf",
+  "source_sha256": "f5b3f2c4fb1505926af645936acc524ef898781a5f043629ff1b3bd6efe68bfd",
+  "review_date": "2026-11-18",
+  "order_is_fixed_by_segment": true,
+  "position_and_side_random_each_round": true,
+  "orientation_relative_to_track_fixed_by_rules": false,
+  "track": {
+    "field_mm": [
+      6200,
+      2000
+    ],
+    "black_line_width_mm": 20,
+    "start_finish_line_mm": [
+      500,
+      20
+    ],
+    "max_car_mm": [
+      250,
+      200,
+      200
+    ],
+    "single_run_max_s": 300
+  },
+  "stage_completion_marker": {
+    "dimensions_mm": [
+      120,
+      50,
+      120
+    ],
+    "source_pdf_page": 10,
+    "note": "赛段完成标识，不是四个计分障碍之一；可能引发测距/红外触发，不能用触发次数直接当障碍序号"
+  },
+  "obstacles": [
+    {
+      "order": 1,
+      "segment": 1,
+      "route": "西安（长安）→敦煌",
+      "name_as_ppt": "敦煌莫高窟",
+      "dimensions_mm_as_listed": [
+        150,
+        100,
+        150
+      ],
+      "dimensions_interpretation": "平面两轴×高度；摆放朝向未被规则固定",
+      "source_pdf_page": 11,
+      "shape_visual_observation": "长方形基座，上部为楼阁和山体造型",
+      "internal_iron_weight_kg": null,
+      "diagonal_bound_note": "矩形外接包络任意平面转角下的保守投影上界，是几何推导，不是PPT新增尺寸",
+      "position": "对应赛段内随机位置、循迹线任意一侧",
+      "calibration_status": "not_measured",
+      "validated_motion_time_ranges_s": null,
+      "planar_diagonal_mm_approx": 180.3,
+      "planar_projection_upper_mm_rounded_up": 181
+    },
+    {
+      "order": 2,
+      "segment": 2,
+      "route": "敦煌→喀什",
+      "name_as_ppt": "新疆阿凡提",
+      "dimensions_mm_as_listed": [
+        60,
+        60,
+        150
+      ],
+      "dimensions_interpretation": "平面两轴×高度；摆放朝向未被规则固定",
+      "source_pdf_page": 12,
+      "shape_visual_observation": "圆形基座的人物造型；人物截面随高度变化",
+      "internal_iron_weight_kg": null,
+      "diagonal_bound_note": "矩形外接包络任意平面转角下的保守投影上界，是几何推导，不是PPT新增尺寸",
+      "position": "对应赛段内随机位置、循迹线任意一侧",
+      "calibration_status": "not_measured",
+      "validated_motion_time_ranges_s": null,
+      "planar_diagonal_mm_approx": 84.9,
+      "planar_projection_upper_mm_rounded_up": 85
+    },
+    {
+      "order": 3,
+      "segment": 3,
+      "route": "喀什→巴格达",
+      "name_as_ppt": "德黑兰自由纪念塔",
+      "dimensions_mm_as_listed": [
+        120,
+        70,
+        150
+      ],
+      "dimensions_interpretation": "平面两轴×高度；摆放朝向未被规则固定",
+      "source_pdf_page": 13,
+      "shape_visual_observation": "宽脚塔体，中央有拱形镂空",
+      "internal_iron_weight_kg": null,
+      "diagonal_bound_note": "矩形外接包络任意平面转角下的保守投影上界，是几何推导，不是PPT新增尺寸",
+      "position": "对应赛段内随机位置、循迹线任意一侧",
+      "calibration_status": "not_measured",
+      "validated_motion_time_ranges_s": null,
+      "planar_diagonal_mm_approx": 138.9,
+      "planar_projection_upper_mm_rounded_up": 139
+    },
+    {
+      "order": 4,
+      "segment": 4,
+      "route": "巴格达→罗马",
+      "name_as_ppt": "伊斯坦布尔圣菲索亚大教堂",
+      "dimensions_mm_as_listed": [
+        110,
+        100,
+        170
+      ],
+      "dimensions_interpretation": "平面两轴×高度；摆放朝向未被规则固定",
+      "source_pdf_page": 14,
+      "shape_visual_observation": "长方形基座、穹顶和细塔，底部配重",
+      "internal_iron_weight_kg": 1.0,
+      "diagonal_bound_note": "矩形外接包络任意平面转角下的保守投影上界，是几何推导，不是PPT新增尺寸",
+      "position": "对应赛段内随机位置、循迹线任意一侧",
+      "calibration_status": "not_measured",
+      "validated_motion_time_ranges_s": null,
+      "planar_diagonal_mm_approx": 148.7,
+      "planar_projection_upper_mm_rounded_up": 149
+    }
+  ],
+  "firmware_status": "R23 CAL已同步原D盘工程，全部主动轮PWM100，使用用户实测曲线分别计算左右转向及几何绕行；未知模型用181mm最大包络，回线靠探头事件。Keil0错误0警告、软件验证通过，助手未烧录、R23完整实车避障效果未验证。",
+  "current_reference_car": {
+    "envelope_length_mm": 195,
+    "envelope_width_mm": 150,
+    "envelope_height_mm": null,
+    "dimensions_source": "用户在本对话精确实测：宽15cm，长19.5cm",
+    "dimensions_record_date": "2026-11-18",
+    "motion_calibration_status": "preliminary_repeats_at_profiles_2_5_8_other_profiles_single_observation",
+    "pwm60_distance_time_measurements": null,
+    "pwm90_left_right_angle_time_measurements": null,
+    "calibration_firmware": {
+      "version": "C2_MAX",
+      "created_date": "2026-11-18",
+      "physical_test_status": "user_reported_motion_points_received_assuming_C2_MAX",
+      "source_project": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-02\\new-chat\\firmware\\calibration_c2_max\\Calibration_MAX.uvprojx",
+      "hex_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-02\\new-chat\\outputs\\小车标定_C2_MAX\\Car_Calibration_C2_MAX.hex",
+      "sha256": "5b75a7c49237d1894666627d3433cf9ad6c5153cbb8d4dc3d85bb7ccd60c1612",
+      "startup_boost": false,
+      "preparation_ms": 3000,
+      "profiles_are_command_settings_not_measured_results": true,
+      "profiles": [
+        {
+          "number": 1,
+          "left_pwm": 100,
+          "right_pwm": 100,
+          "command_duration_ms": 800
+        },
+        {
+          "number": 2,
+          "left_pwm": 100,
+          "right_pwm": 100,
+          "command_duration_ms": 1200
+        },
+        {
+          "number": 3,
+          "left_pwm": 100,
+          "right_pwm": 100,
+          "command_duration_ms": 2000
+        },
+        {
+          "number": 4,
+          "left_pwm": -100,
+          "right_pwm": 100,
+          "command_duration_ms": 200
+        },
+        {
+          "number": 5,
+          "left_pwm": -100,
+          "right_pwm": 100,
+          "command_duration_ms": 400
+        },
+        {
+          "number": 6,
+          "left_pwm": -100,
+          "right_pwm": 100,
+          "command_duration_ms": 600
+        },
+        {
+          "number": 7,
+          "left_pwm": 100,
+          "right_pwm": -100,
+          "command_duration_ms": 200
+        },
+        {
+          "number": 8,
+          "left_pwm": 100,
+          "right_pwm": -100,
+          "command_duration_ms": 400
+        },
+        {
+          "number": 9,
+          "left_pwm": 100,
+          "right_pwm": -100,
+          "command_duration_ms": 600
+        }
+      ]
+    },
+    "calibration_firmware_history": [
+      {
+        "version": "C1",
+        "created_date": "2026-11-18",
+        "physical_test_status": "not_yet_tested",
+        "source_project": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-02\\new-chat\\firmware\\calibration_c1\\Calibration.uvprojx",
+        "hex_path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-02\\new-chat\\outputs\\小车标定_C1\\Car_Calibration_C1.hex",
+        "sha256": "2478b44f31862b842402f8488c3501dc401dad45098a2e6119aacb5fb711eb99",
+        "startup_boost": false,
+        "preparation_ms": 3000,
+        "profiles_are_command_settings_not_measured_results": true,
+        "profiles": [
+          {
+            "number": 1,
+            "left_pwm": 60,
+            "right_pwm": 60,
+            "command_duration_ms": 800
+          },
+          {
+            "number": 2,
+            "left_pwm": 60,
+            "right_pwm": 60,
+            "command_duration_ms": 1200
+          },
+          {
+            "number": 3,
+            "left_pwm": 60,
+            "right_pwm": 60,
+            "command_duration_ms": 2000
+          },
+          {
+            "number": 4,
+            "left_pwm": -90,
+            "right_pwm": 90,
+            "command_duration_ms": 200
+          },
+          {
+            "number": 5,
+            "left_pwm": -90,
+            "right_pwm": 90,
+            "command_duration_ms": 400
+          },
+          {
+            "number": 6,
+            "left_pwm": -90,
+            "right_pwm": 90,
+            "command_duration_ms": 600
+          },
+          {
+            "number": 7,
+            "left_pwm": 90,
+            "right_pwm": -90,
+            "command_duration_ms": 200
+          },
+          {
+            "number": 8,
+            "left_pwm": 90,
+            "right_pwm": -90,
+            "command_duration_ms": 400
+          },
+          {
+            "number": 9,
+            "left_pwm": 90,
+            "right_pwm": -90,
+            "command_duration_ms": 600
+          }
+        ],
+        "user_report_date": "2026-11-18",
+        "user_report": "用户反馈车完全不动，要求将测量程序动力调到最大；具体原因尚未确认，没有距离/角度数据。"
+      }
+    ],
+    "pwm100_distance_time_measurements": [
+      {
+        "profile": 1,
+        "command_duration_ms": 800,
+        "distance_cm": 18.5,
+        "displacement_over_command_time_cm_s": 23.125
+      },
+      {
+        "profile": 2,
+        "command_duration_ms": 1200,
+        "distance_cm": 27.0,
+        "displacement_over_command_time_cm_s": 22.5
+      },
+      {
+        "profile": 3,
+        "command_duration_ms": 2000,
+        "distance_cm": 46.0,
+        "displacement_over_command_time_cm_s": 23.0
+      }
+    ],
+    "pwm100_left_right_angle_time_measurements": [
+      {
+        "profile": 4,
+        "direction": "left",
+        "command_duration_ms": 200,
+        "angle_deg": 40.0
+      },
+      {
+        "profile": 5,
+        "direction": "left",
+        "command_duration_ms": 400,
+        "angle_deg": 82.0
+      },
+      {
+        "profile": 6,
+        "direction": "left",
+        "command_duration_ms": 600,
+        "angle_deg": 118.0
+      },
+      {
+        "profile": 7,
+        "direction": "right",
+        "command_duration_ms": 200,
+        "angle_deg": 30.0
+      },
+      {
+        "profile": 8,
+        "direction": "right",
+        "command_duration_ms": 400,
+        "angle_deg": 70.0
+      },
+      {
+        "profile": 9,
+        "direction": "right",
+        "command_duration_ms": 600,
+        "angle_deg": 110.0
+      }
+    ],
+    "user_motion_observations": [
+      {
+        "date": "2026-11-18",
+        "source": "用户在本对话进一步反馈：假如动力不是最大的，就完全动不了了",
+        "interpretation": "低档运动不可靠的用户观察；起步与持续运行条件、地面和电池状态尚未分离验证",
+        "quantitative_calibration_result": false,
+        "planning_constraint": "先用可可靠运动的档位标定；PWM100数据不能直接套用比赛PWM60/90及回线75，改档后需验证停车和回线"
+      }
+    ],
+    "motion_calibration_record": "project_data/calibration_pwm100_2026-11-18.json",
+    "pwm100_measurement_conditions": {
+      "ground_surface": "比赛实际地面（具体材质未说明）",
+      "ground_matches_competition": true,
+      "repeat_count_per_profile": null,
+      "values_are_repeat_means": false,
+      "source": "2026-11-18用户确认比赛实际地面、首轮各1次；随后三行新测按项目2/5/8新增记录",
+      "battery_type_and_state": null,
+      "repeat_count_by_profile": {
+        "1": 1,
+        "2": 3,
+        "3": 1,
+        "4": 1,
+        "5": 4,
+        "6": 1,
+        "7": 1,
+        "8": 4,
+        "9": 1
+      }
+    },
+    "pwm100_repeat_measurement_summary": [
+      {
+        "profile": 2,
+        "action": "forward",
+        "unit": "cm",
+        "command_duration_ms": 1200,
+        "raw_values": [
+          27.0,
+          26.0,
+          26.0
+        ],
+        "sample_count": 3,
+        "mean": 26.333333333333332,
+        "minimum": 26.0,
+        "maximum": 27.0,
+        "observed_span": 1.0,
+        "sample_standard_deviation": 0.5773502691896257
+      },
+      {
+        "profile": 5,
+        "action": "left",
+        "unit": "degree",
+        "command_duration_ms": 400,
+        "raw_values": [
+          82.0,
+          75.0,
+          70.0,
+          75.0
+        ],
+        "sample_count": 4,
+        "mean": 75.5,
+        "minimum": 70.0,
+        "maximum": 82.0,
+        "observed_span": 12.0,
+        "sample_standard_deviation": 4.932882862316247
+      },
+      {
+        "profile": 8,
+        "action": "right",
+        "unit": "degree",
+        "command_duration_ms": 400,
+        "raw_values": [
+          70.0,
+          64.0,
+          69.0,
+          69.0
+        ],
+        "sample_count": 4,
+        "mean": 68.0,
+        "minimum": 64.0,
+        "maximum": 70.0,
+        "observed_span": 6.0,
+        "sample_standard_deviation": 2.70801280154532
+      }
+    ],
+    "race_firmware": {
+      "version": "R23_CAL",
+      "deployment_date": "2026-11-18",
+      "project_path": "D:\\BaiduNetdiskDownload\\STC32智能小车\\主程序\\Project.uvprojx",
+      "hex_path": "D:\\BaiduNetdiskDownload\\STC32智能小车\\主程序\\Objects\\Car_Race_R23_CAL.hex",
+      "hex_sha256": "a9d683690d7077fb01fc28ff401a121dbc773e1a700dcff052a6736955bebf3d",
+      "source_backup": "D:\\BaiduNetdiskDownload\\STC32智能小车\\主程序\\整合前备份\\source_before_race_R23_2026-11-18.zip",
+      "motion_measurements_source": "project_data/calibration_pwm100_2026-11-18.json",
+      "active_wheel_pwm": 100,
+      "ultrasonic_trigger_mm": 350,
+      "trigger_echo_count": 2,
+      "emergency_mm": 90,
+      "unknown_obstacle_projection_mm": 181,
+      "turn_min_max_estimated_deg": [
+        50,
+        70
+      ],
+      "turn_angle_feedback": false,
+      "line_rejoin_uses_sensor_events": true,
+      "geometry_margin_values_are_unvalidated_design_choices": true,
+      "automatic_finish_detection": false,
+      "physical_full_route_validation_status": "not_performed",
+      "flashed_by_agent": false,
+      "source_zip": "C:\\Users\\Administrator\\Documents\\Codex\\2026-11-02\\new-chat\\outputs\\小车比赛程序_R23_实测修订_源码及HEX.zip"
+    }
+  }
+}

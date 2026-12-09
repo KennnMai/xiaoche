@@ -1,0 +1,24 @@
+DAPLink / STM32F103C8 / PA12 固件下载入口
+
+无需导入 RT-Thread Studio 工程，也不需要安装 Keil。
+本目录复用电脑上已有的 RT-Thread Studio PyOCD 0.27.0 和 STM32F1 芯片包。
+
+先运行 01_check_connection.cmd。
+它枚举下载器，通过 SWD 连接 STM32F103C8 并读取 CPUID，不擦除或编程 Flash。
+窗口出现 CONNECTION CHECK PASSED 才表示本次检测通过。
+如果提示错误，将整个窗口截图；日志也会保存在 logs 目录。
+
+确认接线、供电正常且电机已断开后，可运行 02_flash_PA12.cmd。
+该入口会检查固件 SHA-256，再检查 SWD 连接，通过后才开始烧录。
+固定目标为 stm32f103c8，SWD 频率为 100000 Hz，按扇区擦除，不执行整片擦除或更改选项字节。
+Car_V23_Race_PA12.hex 的地址范围不包含最后两页标定区。
+发生错误时停止并保存日志，避免连续重复下载。
+
+连接：DAPLink TCK/CK -> 核心板 SWCLK；TMS/IO -> SWDIO；GND -> GND。
+核心板仍插在整车底板并另行供电时，下载器的 3V3 与 5V 电源输出留空。
+裸核心板单独供电的接法需要另行确认，不要用下载器电源带整车。
+
+固件 SHA-256：
+a5a0a0f8ce21d7acdc743fca98d21a037cbab70cbde35051b9da3d6847182fd4
+
+2026-12-09 实车验证：已取得 CPUID 读取通过和 16 KiB 烧录成功日志；已通过 DAPLink 只读回读前 16 KiB Flash，与交接 HEX 的数据及 0xFF 填充镜像逐字节比对，全部一致。验证记录在 logs 目录的 .verification.json 文件中。整车传感器、电机标定和赛道运行仍需后续实测。

@@ -1,0 +1,3 @@
+# Preserve exact source/firmware bytes used by the recorded SHA-256 manifests.
+# Git can still detect and display text diffs; only EOL conversion is disabled.
+* -text

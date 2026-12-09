@@ -1,0 +1,587 @@
+{
+  "snapshot_date": "2026-12-09",
+  "timezone": "Asia/Shanghai",
+  "description": "Current car firmware, source, documentation and diagnostic tools; original working folders preserved.",
+  "files": [
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/00_先看这里.md",
+      "bytes": 4502,
+      "sha256": "209a5e19e18fa9346f7727d4b3c1a119757c4c0919bc0a1ce7088aa96ee7f814"
+    },
+    {
+      "path": "PWM_Fix_PA12/validation.log",
+      "bytes": 1328,
+      "sha256": "204fe093bda2d45fd37be8bfb511ea511b0bd884d649d46ebbdc790d81f42d31"
+    },
+    {
+      "path": "PWM_Fix_PA12/PWM_fix.patch",
+      "bytes": 2387,
+      "sha256": "d490a9dabdc26993617196a362638f59fab2e3f904580f33a890d6b6121419b1"
+    },
+    {
+      "path": "PWM_Fix_PA12/original-source-sha256.json",
+      "bytes": 3499,
+      "sha256": "48ee2ef290648d369cdaf085d614fa687699641442eed794e58e374c973d1626"
+    },
+    {
+      "path": "PWM_Fix_PA12/Car_V23_PA12_PWMFix.hex",
+      "bytes": 51708,
+      "sha256": "2853dde5acb42c45acbfaf102912d6c081d46313314a2205c89050960a6d5dad"
+    },
+    {
+      "path": "PWM_Fix_PA12/Car_V23_PA12_PWMFix.elf",
+      "bytes": 530912,
+      "sha256": "99c4a0f7c2c7f6d10c4dcf9a1f4cacb537ac132da42b92dd654c14f266a47e14"
+    },
+    {
+      "path": "PWM_Fix_PA12/Car_V23_PA12_PWMFix.bin",
+      "bytes": 18360,
+      "sha256": "4a6bbbf2dc3b22096f3378e38cd339efb598a64bf14f8af3f480f60008a32a66"
+    },
+    {
+      "path": "PWM_Fix_PA12/build.ps1",
+      "bytes": 4817,
+      "sha256": "9772a55a7aa7ce2fd741e0672d2d390ffdb7f28a618fdb8a8273a50a6e06f3d7"
+    },
+    {
+      "path": "PWM_Fix_PA12/build.log",
+      "bytes": 531,
+      "sha256": "2d526c3cc2ba2c1859428345b72df737747e1c07d32b41e608265558dc5f87ab"
+    },
+    {
+      "path": "PWM_Fix_PA12/build-manifest.json",
+      "bytes": 3900,
+      "sha256": "f9c77fc3874ad2ba7d96edef22358da52329082ddf2cbd40a13f57217c3018f2"
+    },
+    {
+      "path": "PWM_Fix_PA12/使用说明.txt",
+      "bytes": 2997,
+      "sha256": "9427a5b51048d6bd13d1ea9ae6990815b38581336a437f5afe0b9324acc1ccb3"
+    },
+    {
+      "path": "PWM_Fix_PA12/01_flash_PWMFix.cmd",
+      "bytes": 3057,
+      "sha256": "87d37f535a49725e4ada77896b3896121df1bf291a2826270485174335b821ed"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/Start/system_stm32f10x.h",
+      "bytes": 2085,
+      "sha256": "919dc1f5c6bbba74cb712e8ec7cf73f1988eafa9438c706526fb401a2ab4672d"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/Start/system_stm32f10x.c",
+      "bytes": 36557,
+      "sha256": "45f52950f5fc6509920fb26d1362e8457907c2d62fa455cbe3c6ce6daa974a76"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/Start/stm32f10x.h",
+      "bytes": 633941,
+      "sha256": "4ee722d262c1e7d7505d7dc7eeb8ccaaf67158b51ee4bc177397cd64e74e1b3a"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/Start/core_cm3.h",
+      "bytes": 85714,
+      "sha256": "de4668aa9d314d05769dfb29f028e205b50577c6b2150fc6bccb34bd34179bbb"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/verify_firmware.py",
+      "bytes": 3370,
+      "sha256": "2a7835e8e7a315c83631e4d67df00fe8713d3bbec54ce58f9071d586077eb6c9"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/verification.json",
+      "bytes": 770,
+      "sha256": "bf0738250bee5644f13772c8acf27f4d95426cf956b7554652655506508de87d"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/stm32f103c8.ld",
+      "bytes": 872,
+      "sha256": "f7d05d8c0da4aaa668135116118568c1957bb9d917410ea37ae889e81989be7e"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/startup.S",
+      "bytes": 1158,
+      "sha256": "c3ee7660a3debdeab5fb58d986c8c1e03f00a4667fe4658e6394d7aa71bbf63f"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/main.c",
+      "bytes": 4727,
+      "sha256": "c8db13bb070b239fefba7bd897eb9ffa587d598e75b3655706c88f777127cd72"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/LeftWheel_B_Continuous.hex",
+      "bytes": 3934,
+      "sha256": "96d84e0d9eb8284fd08f50366fc0f57f82e425d2d18857e07cd5b3e10ad2acd2"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/LeftWheel_B_Continuous.elf",
+      "bytes": 387140,
+      "sha256": "65f60fe373a72e2949dcfd61967f209ebccf318ba81cea5e3f1f1cc7d283b8ad"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/LeftWheel_B_Continuous.bin",
+      "bytes": 1376,
+      "sha256": "67e2d273e185f4fd8611c51bd3f594f47f70e0fb88fb42cf8cd6933c84d263ca"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/Car_V23_Race_PA12.hex",
+      "bytes": 44892,
+      "sha256": "a5a0a0f8ce21d7acdc743fca98d21a037cbab70cbde35051b9da3d6847182fd4"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/build.ps1",
+      "bytes": 2084,
+      "sha256": "ab446dd5195be8a19664329833eaf464d9ddac81fd02d1dcc55cd7f19afb7510"
+    },
+    {
+      "path": "PWM_Fix_PA12/verify_firmware.py",
+      "bytes": 6560,
+      "sha256": "577bd49ed71599db98fac83a6b72eb6755a410767e259f033666c9c72be7954f"
+    },
+    {
+      "path": "PWM_Fix_PA12/GCC/compat.c",
+      "bytes": 708,
+      "sha256": "67a3756c54fe38473ceab474a5653389f5e112ba984599e09da78abb00984cd3"
+    },
+    {
+      "path": "PWM_Fix_PA12/GCC/stm32f103c8.ld",
+      "bytes": 943,
+      "sha256": "6821328465e592bba474edf194af9c442bcdf6474f5ddf03b7e93b8b0e3d5628"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/build-pa12.log",
+      "bytes": 567,
+      "sha256": "04c1b964f77b9c8e54bca9879c4e353bbf563996521f8ade55e80a91ce28e021"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/ToF/modules/vl53l4cd_calibration.h",
+      "bytes": 2884,
+      "sha256": "1081096ff0f4b009260a3f55a9eafe749a4bad4dc234c317de6da2774ee3f0f4"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/ToF/modules/vl53l4cd_calibration.c",
+      "bytes": 6721,
+      "sha256": "b14af3cff37a7c7631e98765ea1df03814b8c2017550fafc3c2c5137189f9dac"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/ToF/modules/vl53l4cd_api.h",
+      "bytes": 15492,
+      "sha256": "9b3de5727f7f86b5850413fe0abb4ade891efe29f19e220511ee24789475da3e"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/ToF/modules/vl53l4cd_api.c",
+      "bytes": 20147,
+      "sha256": "3168e41b13e150fc59a20b8419b0244187313a4c558e674465ef19e79e74b065"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/ToF/vl53l4cd.h",
+      "bytes": 7878,
+      "sha256": "f40c79513f4f1d5d44f649ee5eb12cd061751cb755f1dd647c8b1347e102a49c"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/ToF/vl53l4cd.c",
+      "bytes": 16231,
+      "sha256": "63bfd37ea22f8e8b31fea9ec30aaa7fc20228f2cc579a5d35b1402e0d954f63a"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/ToF/LICENSE.md",
+      "bytes": 385,
+      "sha256": "e6a7276f62d30c9fecf789f7dd6891a6e700670d8729cf24b56b42801ae5d216"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/tests/pwm_regression.py",
+      "bytes": 2325,
+      "sha256": "a2ac5efe3a926ac310f245d1115e9dcbee644d799f75a802eb7e634e362d917e"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/tests/pwm_harness.c",
+      "bytes": 4497,
+      "sha256": "312f8b0fa26c0050bb0145f54992703f9e40a277705c6da992e354ce8db5a40b"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/tests/control_test.c",
+      "bytes": 4720,
+      "sha256": "ee44b91d3f2162e0273226600b01ee4f97f43de75a648bac15a38c0cefef58b2"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/Start/system_stm32f10x.h",
+      "bytes": 2085,
+      "sha256": "919dc1f5c6bbba74cb712e8ec7cf73f1988eafa9438c706526fb401a2ab4672d"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/Start/system_stm32f10x.c",
+      "bytes": 36557,
+      "sha256": "45f52950f5fc6509920fb26d1362e8457907c2d62fa455cbe3c6ce6daa974a76"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/使用说明.txt",
+      "bytes": 1716,
+      "sha256": "261c48c725e181347591b9abdbe48728331f017ebe107817861284a2b86e5c4b"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/Start/stm32f10x.h",
+      "bytes": 633941,
+      "sha256": "4ee722d262c1e7d7505d7dc7eeb8ccaaf67158b51ee4bc177397cd64e74e1b3a"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/Start/core_cm3.h",
+      "bytes": 85714,
+      "sha256": "de4668aa9d314d05769dfb29f028e205b50577c6b2150fc6bccb34bd34179bbb"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/Start/core_cm3.c",
+      "bytes": 17273,
+      "sha256": "e93a7e36349e7810f328276a3fed56701e10536779f7527a8ccd140618a556b0"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/App/sensors.h",
+      "bytes": 468,
+      "sha256": "b02e129b0a81f832866c40d6de635568103abca2a481c67d7045aa2e4efa2ca3"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/App/sensors.c",
+      "bytes": 6957,
+      "sha256": "45a6bc059fc05831942000691d65142077edc5b5f40f73028991d4cebb7a6710"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/App/main.c",
+      "bytes": 15615,
+      "sha256": "bf16b61aaf2c25c975c265dd6d00eccc6a5987566f33dda943e3b2266f8b69b6"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/App/control.h",
+      "bytes": 1390,
+      "sha256": "84c2919515e6ab68f03645b7bece619519c07393e5d47a3f6563bf6e6b5b5295"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/App/control.c",
+      "bytes": 12953,
+      "sha256": "4e3efc5f9cbaeae2c915db194297fc5d8f4a88c2b6e99803dae8d6a49f992788"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/App/config.h",
+      "bytes": 798,
+      "sha256": "27ecd5da1e53775e6196786d362d7c5ad2e6cfbe7252e5352abb89e95b88906a"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/App/config.c",
+      "bytes": 5299,
+      "sha256": "d6106e45dbdc42c6501081d809a1cdd0d64a7a28f459f17fa7348bba3304352e"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/App/board.h",
+      "bytes": 1007,
+      "sha256": "c7ec676426ef9eca0b4fd9d642931834039cfe475713d628d9c0439c042470dc"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/App/board.c",
+      "bytes": 14022,
+      "sha256": "0a202d495427b0a6fe09595ce9a5839a26c1c64fb2d6e611fc0019e81fa01d47"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/Car_V23_PA12.uvprojx",
+      "bytes": 15600,
+      "sha256": "4f42f97507aa2535f988ffb90305ba7027ddfe9e4efb45bd44cce2dc0952ffc2"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/Start/startup_stm32f10x_md.s",
+      "bytes": 12765,
+      "sha256": "b939907b5ec14bc1465a131b024030ede25c98c07c2eda490aa2bba65d3daa9b"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/ToF/porting/platform.c",
+      "bytes": 4972,
+      "sha256": "8192a165c2427ffa473ee988f6d51d0356ac51c7ace468a88f2b796cca286e95"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/02_restore_PA12.cmd",
+      "bytes": 2107,
+      "sha256": "9487e6f6b373be2e7f2169eb21b811729d2e9890ce4e41f117cc4cec9a31497b"
+    },
+    {
+      "path": "DAPLink_PA12/read_mode7_fault.ps1",
+      "bytes": 2342,
+      "sha256": "a92f41181e454c9e16f10ac220cdd54b012207602eb53f39761ab1408e18da4e"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/App/sensors.c",
+      "bytes": 6957,
+      "sha256": "45a6bc059fc05831942000691d65142077edc5b5f40f73028991d4cebb7a6710"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/App/main.c",
+      "bytes": 15608,
+      "sha256": "ac78c0155d32412e7f382717aaed7393d2f2c1956217566f041cb6cb4354746e"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/App/control.h",
+      "bytes": 1390,
+      "sha256": "84c2919515e6ab68f03645b7bece619519c07393e5d47a3f6563bf6e6b5b5295"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/App/control.c",
+      "bytes": 12953,
+      "sha256": "4e3efc5f9cbaeae2c915db194297fc5d8f4a88c2b6e99803dae8d6a49f992788"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/App/config.h",
+      "bytes": 798,
+      "sha256": "27ecd5da1e53775e6196786d362d7c5ad2e6cfbe7252e5352abb89e95b88906a"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/App/config.c",
+      "bytes": 5299,
+      "sha256": "d6106e45dbdc42c6501081d809a1cdd0d64a7a28f459f17fa7348bba3304352e"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/App/board.h",
+      "bytes": 1007,
+      "sha256": "c7ec676426ef9eca0b4fd9d642931834039cfe475713d628d9c0439c042470dc"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/App/board.c",
+      "bytes": 13732,
+      "sha256": "87e63724a27ea515ebc523904e8d21fc7a86b59fc5dcaf62cff595818a430d6b"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/Car_V23_PA12.uvprojx",
+      "bytes": 15591,
+      "sha256": "fbe9a276e4f190dac5ba2d8561abeb5db1b088136a60cb3ae0451c8fbb32565b"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/build-pa12.log",
+      "bytes": 567,
+      "sha256": "04c1b964f77b9c8e54bca9879c4e353bbf563996521f8ade55e80a91ce28e021"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/02_接线与标定/逐线接线表_PA12.md",
+      "bytes": 15879,
+      "sha256": "1bb5a521c16fc2ce1ab86fbf75b1bd4b86b2f7bbb55f6b66ef8c360fe3cbd651"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/02_接线与标定/实车标定与验收记录.md",
+      "bytes": 1889,
+      "sha256": "7e37df8a87548985f8bb3bddfa7972c3dbdd3e758310b54ad7d2dc4070055929"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/02_接线与标定/烧录与实车标定.md",
+      "bytes": 10124,
+      "sha256": "387877350277baef34a9ca5f77de928055be51203ef68b0f2971c3467c6b137d"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/01_烧录/配套工具/CH340驱动/DRIVER/CH341SER.VXD",
+      "bytes": 20089,
+      "sha256": "2a946f316edd7e1185deeafdc2de52b2d2843198be098a724233c12f9ccd0dae"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/01_烧录/配套工具/CH340驱动/DRIVER/CH341SER.SYS",
+      "bytes": 39632,
+      "sha256": "0f74725ef943f940114762558d2ab9bd16e35d38228dcc59f68debadc1eab3b1"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/01_烧录/配套工具/CH340驱动/DRIVER/CH341SER.INF",
+      "bytes": 6685,
+      "sha256": "520531702508875890b3924205d774b5a5c1c71c8a2e4a576afbd72cf724bc85"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/01_烧录/配套工具/CH340驱动/DRIVER/CH341S98.SYS",
+      "bytes": 19680,
+      "sha256": "0ecd1222627271ea31d3b64796992b6daf5133d64cc26d43b3873cbe32fd59cb"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/01_烧录/配套工具/CH340驱动/DRIVER/CH341S64.SYS",
+      "bytes": 58368,
+      "sha256": "a4fcde254d367e9c469bf0bd0dbf9770916cf5cf14770722e62989727e526b65"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/01_烧录/配套工具/CH340驱动/DRIVER/CH341PT.DLL",
+      "bytes": 6712,
+      "sha256": "45494ce819c1b5c21abb72dc47a0ca36807e0ed74ce55b631da174c77a9b24db"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/01_烧录/配套工具/CH340驱动/CH341SER.EXE",
+      "bytes": 233018,
+      "sha256": "5c79a8c123d3fa03274fdccc8fad722aaf3b703df35c39b4b42f0b5bfbb26dfd"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/01_烧录/配套工具/sscom42.zip",
+      "bytes": 338572,
+      "sha256": "88e60e333002db4545091fa96bf605dc74c5c8273bef62436ec5cd7bb38d96b8"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/01_烧录/配套工具/FlyMcu.exe",
+      "bytes": 2652672,
+      "sha256": "7cb6fcae532bb8f8710f992d16bfbd95113d8d6dafdf3e2e7e9c1fd4123f35c5"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/01_烧录/Car_V23_Race_PA12.zip",
+      "bytes": 1707125,
+      "sha256": "1ef8061b332829403975d97a1c7a2453beee443456fbf6541ef27bad9444b680"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/01_烧录/Car_V23_Race_PA12.hex",
+      "bytes": 44892,
+      "sha256": "a5a0a0f8ce21d7acdc743fca98d21a037cbab70cbde35051b9da3d6847182fd4"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/App/sensors.h",
+      "bytes": 468,
+      "sha256": "b02e129b0a81f832866c40d6de635568103abca2a481c67d7045aa2e4efa2ca3"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/Start/core_cm3.c",
+      "bytes": 17273,
+      "sha256": "e93a7e36349e7810f328276a3fed56701e10536779f7527a8ccd140618a556b0"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/Start/core_cm3.h",
+      "bytes": 85714,
+      "sha256": "de4668aa9d314d05769dfb29f028e205b50577c6b2150fc6bccb34bd34179bbb"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/Start/startup_stm32f10x_md.s",
+      "bytes": 12765,
+      "sha256": "b939907b5ec14bc1465a131b024030ede25c98c07c2eda490aa2bba65d3daa9b"
+    },
+    {
+      "path": "DAPLink_PA12/Car_V23_Race_PA12.hex",
+      "bytes": 44892,
+      "sha256": "a5a0a0f8ce21d7acdc743fca98d21a037cbab70cbde35051b9da3d6847182fd4"
+    },
+    {
+      "path": "DAPLink_PA12/使用说明.txt",
+      "bytes": 1632,
+      "sha256": "251d5a306c7031b3f16b57eb38aa7b111fae826de13a673745ff9e9bd0aa8a77"
+    },
+    {
+      "path": "DAPLink_PA12/03_read_mode7_fault.cmd",
+      "bytes": 180,
+      "sha256": "49bbb845aa4562ebb6f1fb8ea81e5d1cb5a91e5717898b3a4c9ce2cb11acfb67"
+    },
+    {
+      "path": "DAPLink_PA12/02_flash_PA12.cmd",
+      "bytes": 2107,
+      "sha256": "9487e6f6b373be2e7f2169eb21b811729d2e9890ce4e41f117cc4cec9a31497b"
+    },
+    {
+      "path": "DAPLink_PA12/01_check_connection.cmd",
+      "bytes": 1447,
+      "sha256": "3957a43f2ea45b8756b56a921bed34667e48b18c7c7453d9ac6436ba3a8d60d8"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/99_历史备份/V2.3原版_PB1时钟_源码和烧录文件.zip",
+      "bytes": 154439,
+      "sha256": "87c3f5389f37bf9f6a9857986cde52b10c8a734d88614342f382c6edcbfbc73f"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/99_历史备份/使用说明.md",
+      "bytes": 407,
+      "sha256": "5748aae5cb2755e4bf49a4cd61767a1381fed5bef8b72739251c7e82dd1b0041"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/04_硬件与赛道资料/V2.3车架完整尺寸参数册.pdf",
+      "bytes": 2453085,
+      "sha256": "d414fefe8aa0667f574ebf79003e916b024647eae9fa5c22c3653419c67bc290"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/04_硬件与赛道资料/STM32F103C8T6核心板参考原理图.pdf",
+      "bytes": 316287,
+      "sha256": "907e5defe16f308f41642fa4b3bfd83346f6c4b8ed69f17b66372cbe772fb92f"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/04_硬件与赛道资料/STM32_10B扩展底板原理图.pdf",
+      "bytes": 392543,
+      "sha256": "66826127307dc4645d30bbf3f3c0172c095d04dc5bd03a987f996aebffe3ab7b"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/04_硬件与赛道资料/race_obstacles.json",
+      "bytes": 14784,
+      "sha256": "20c89aa544fdb0a7b75c5ea4d25adac611c245216720f4f4e010d6c2ed5069f7"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/04_硬件与赛道资料/感为V3八路灰度传感器_厂家手册.pdf",
+      "bytes": 11258849,
+      "sha256": "889042c12fe2113172dadc6b9e052aa1b69002092278d6c2a269791a4688051b"
+    },
+    {
+      "path": "LeftWheel_B_Continuous/01_flash_left_B.cmd",
+      "bytes": 2989,
+      "sha256": "a3be9dd30e997ccf6a20da9c0dbf28cb528b11caf7e017fef9e94e7357a73d3f"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/04_硬件与赛道资料/2026年循迹小车分散实训PPT.pdf",
+      "bytes": 3128841,
+      "sha256": "f5b3f2c4fb1505926af645936acc524ef898781a5f043629ff1b3bd6efe68bfd"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/ToF/porting/platform.c",
+      "bytes": 4972,
+      "sha256": "8192a165c2427ffa473ee988f6d51d0356ac51c7ace468a88f2b796cca286e95"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/ToF/modules/vl53l4cd_calibration.h",
+      "bytes": 2884,
+      "sha256": "1081096ff0f4b009260a3f55a9eafe749a4bad4dc234c317de6da2774ee3f0f4"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/ToF/modules/vl53l4cd_calibration.c",
+      "bytes": 6721,
+      "sha256": "b14af3cff37a7c7631e98765ea1df03814b8c2017550fafc3c2c5137189f9dac"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/ToF/modules/vl53l4cd_api.h",
+      "bytes": 15492,
+      "sha256": "9b3de5727f7f86b5850413fe0abb4ade891efe29f19e220511ee24789475da3e"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/ToF/modules/vl53l4cd_api.c",
+      "bytes": 20147,
+      "sha256": "3168e41b13e150fc59a20b8419b0244187313a4c558e674465ef19e79e74b065"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/ToF/vl53l4cd.h",
+      "bytes": 7878,
+      "sha256": "f40c79513f4f1d5d44f649ee5eb12cd061751cb755f1dd647c8b1347e102a49c"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/ToF/vl53l4cd.c",
+      "bytes": 16231,
+      "sha256": "63bfd37ea22f8e8b31fea9ec30aaa7fc20228f2cc579a5d35b1402e0d954f63a"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/ToF/LICENSE.md",
+      "bytes": 385,
+      "sha256": "e6a7276f62d30c9fecf789f7dd6891a6e700670d8729cf24b56b42801ae5d216"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/tests/control_test.c",
+      "bytes": 4720,
+      "sha256": "ee44b91d3f2162e0273226600b01ee4f97f43de75a648bac15a38c0cefef58b2"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/Start/system_stm32f10x.h",
+      "bytes": 2085,
+      "sha256": "919dc1f5c6bbba74cb712e8ec7cf73f1988eafa9438c706526fb401a2ab4672d"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/Start/system_stm32f10x.c",
+      "bytes": 36557,
+      "sha256": "45f52950f5fc6509920fb26d1362e8457907c2d62fa455cbe3c6ce6daa974a76"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/Start/stm32f10x.h",
+      "bytes": 633941,
+      "sha256": "4ee722d262c1e7d7505d7dc7eeb8ccaaf67158b51ee4bc177397cd64e74e1b3a"
+    },
+    {
+      "path": "V2.3_小车交接包_PA12_2026-12-09/03_Keil源码/ToF/porting/platform.h",
+      "bytes": 3491,
+      "sha256": "391a6def00222e3579d11af2395fea8f68a8d4453a6800f2d294eb12f2ac1331"
+    },
+    {
+      "path": "PWM_Fix_PA12/Source/ToF/porting/platform.h",
+      "bytes": 3491,
+      "sha256": "391a6def00222e3579d11af2395fea8f68a8d4453a6800f2d294eb12f2ac1331"
+    }
+  ]
+}
